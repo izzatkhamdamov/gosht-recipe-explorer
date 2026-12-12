@@ -13,7 +13,7 @@
 
 ## Student information
 
-| | |
+| Field | Details |
 |---|---|
 | **Student name** | Khamdamov Izzat |
 | **Student ID** | 2024791267 |
@@ -59,7 +59,7 @@ there after the app is closed and opened again.
   "no results" message, and correct handling of empty input (no API request).
 - **Favorites screen**: open or remove saved recipes; favorites persist after
   restarting the app (shared_preferences).
-- **About screen**: student name, student ID, profile photo, app name and description.
+- **About screen**: student name, student ID with an initials avatar, app name and description.
 - **Bottom navigation**: Home, Search and Favorites tabs with a highlighted selected tab.
 - **Loading, error and retry states** on every screen that loads data. The app
   shows a friendly message instead of crashing when there is no internet or the API fails.
@@ -190,8 +190,3 @@ flutter build apk --release
 
 > An internet connection is needed to load recipes. Without internet the app shows
 > a friendly error with a **Try again** button, and saved favorites can still be opened.
-
-## Profile photo
-
-Put your photo at `assets/images/profile.jpg` (square, about 400×400 px). Until the
-file exists, the About screen shows the initials "KI" instead.
