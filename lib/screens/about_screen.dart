@@ -13,7 +13,10 @@ class AboutScreen extends StatelessWidget {
   // ---- Student information (edit here) ----
   static const String studentName = 'Khamdamov Izzat';
   static const String studentId = '2024791267';
-  static const String profilePhotoPath = 'assets/images/profile.jpg';
+  // The picture shown in the circle at the top. It uses the GÖSHT logo;
+  // to show a personal photo instead, add it to assets/images/ and
+  // change this path (e.g. 'assets/images/profile.jpg').
+  static const String profilePhotoPath = 'assets/images/gosht_logo.jpg';
 
   @override
   Widget build(BuildContext context) {
@@ -62,13 +65,17 @@ class AboutScreen extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(14),
-                      child: Image.asset(
-                        'assets/images/gosht_logo.jpg',
-                        width: 56,
-                        height: 56,
-                        fit: BoxFit.cover,
+                    Container(
+                      width: 56,
+                      height: 56,
+                      decoration: BoxDecoration(
+                        color: AppColors.orange.withValues(alpha: 0.12),
+                        borderRadius: BorderRadius.circular(14),
+                      ),
+                      child: const Icon(
+                        Icons.restaurant_menu_rounded,
+                        color: AppColors.orange,
+                        size: 30,
                       ),
                     ),
                     const SizedBox(width: 14),
@@ -142,8 +149,8 @@ class AboutScreen extends StatelessWidget {
     );
   }
 
-  /// The round profile photo with an orange ring.
-  /// If the photo file is missing, the initials "KI" are shown instead,
+  /// The round photo (the GÖSHT logo) with an orange-gold ring.
+  /// If the image file is missing, the initials "KI" are shown instead,
   /// so the app never crashes because of a missing image.
   Widget _buildProfilePhoto() {
     return Container(

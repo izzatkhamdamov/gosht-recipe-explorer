@@ -59,7 +59,7 @@ there after the app is closed and opened again.
   "no results" message, and correct handling of empty input (no API request).
 - **Favorites screen**: open or remove saved recipes; favorites persist after
   restarting the app (shared_preferences).
-- **About screen**: student name, student ID with an initials avatar, app name and description.
+- **About screen**: student name, student ID, photo (the GÖSHT logo), app name and description.
 - **Bottom navigation**: Home, Search and Favorites tabs with a highlighted selected tab.
 - **Loading, error and retry states** on every screen that loads data. The app
   shows a friendly message instead of crashing when there is no internet or the API fails.
