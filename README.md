@@ -19,7 +19,7 @@
 | **Student ID** | 2024791267 |
 | **App name** | GÖSHT |
 | **Project** | Recipe Explorer App (Flutter final project) |
-| **Flutter version** | 3.50.1 (stable channel), Dart 3.14.0 |
+| **Flutter version** | `Flutter 3.50.1 • channel stable • https://github.com/flutter/flutter.git` |
 | **Platforms** | Android and iOS |
 
 ## Description
@@ -64,7 +64,7 @@ there after the app is closed and opened again.
 - **Loading, error and retry states** on every screen that loads data. The app
   shows a friendly message instead of crashing when there is no internet or the API fails.
 
-### Implemented optional (bonus) features
+### Optional extensions implemented
 - ✅ **Random meal** – "Surprise me" button on the Home screen (`random.php`).
 - ✅ **Dark mode switch** – in the Home app bar and on the About screen; the choice is saved.
 - ✅ **Pull-to-refresh** – on the Home and Meal list screens.
