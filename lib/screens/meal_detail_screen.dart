@@ -206,7 +206,8 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
           Text(_meal.name, style: textTheme.headlineLarge),
           const SizedBox(height: 14),
 
-          // ---- Category / area / ingredient count ----
+          // ---- Category / area ----
+          // (The ingredient count is shown in the "Ingredients (9)" heading.)
           Wrap(
             spacing: 8,
             runSpacing: 8,
@@ -215,11 +216,6 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                 _InfoChip(icon: Icons.restaurant_menu, text: _meal.category),
               if (_meal.area.isNotEmpty)
                 _InfoChip(icon: Icons.public_rounded, text: _meal.area),
-              if (_meal.ingredients.isNotEmpty)
-                _InfoChip(
-                  icon: Icons.kitchen_outlined,
-                  text: '${_meal.ingredients.length} ingredients',
-                ),
             ],
           ),
 
@@ -262,7 +258,10 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
 
       // ---- Ingredients ----
       const SizedBox(height: 28),
-      Text('Ingredients', style: textTheme.headlineSmall),
+      Text(
+        'Ingredients (${_meal.ingredients.length})',
+        style: textTheme.headlineSmall,
+      ),
       const SizedBox(height: 12),
       Container(
         decoration: BoxDecoration(
